@@ -1,22 +1,18 @@
 {
     "latex-workshop.latex.recipes": [
         {
-            "name": "xelatex-custom",
+            "name": "make-all",
             "tools": [
-                "xelatex-custom"
+                "make-all"
             ]
         }
     ],
     "latex-workshop.latex.tools": [
         {
-            "name": "xelatex-custom",
-            "command": "xelatex",
+            "name": "make-all",
+            "command": "make",
             "args": [
-                "-synctex=1",
-                "-interaction=nonstopmode",
-                "-file-line-error",
-                "-output-directory=build",
-                "%DOC%"
+                "all"
             ]
         }
     ],

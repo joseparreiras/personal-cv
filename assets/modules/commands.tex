@@ -1,0 +1,76 @@
+% Main CV section commands
+
+\newcommand{\makecvtitle}[0]{%
+    \par{%
+        \centering
+        {\Huge \textsc{\cvname}%
+        }\bigskip\par
+    }%
+}
+
+\newcommand{\makepersonal}[0]{%
+    \section{\@cvsectionpersonal}%
+    \begin{tabular}{rp{10.75cm}}%
+        \textsc{\ifenglish{Place and Date of Birth:}{Nascimento:}} & \cvbirth \\%
+        \textsc{\ifenglish{US Address:}{Endereço (EUA):}} & \cvaddressus \\%
+        \textsc{\ifenglish{BR Address:}{Endereço (BR):}} & \cvaddressbr \\%
+        \textsc{\ifenglish{Phone:}{Telefone:}} & \href{tel:\cvphoneus}{\cvphoneus} \ifenglish{(US)}{(EUA)} \quad \href{tel:\cvphonebr}{\cvphonebr} \ifenglish{(BR)}{(BR)} \\%
+        \textsc{\ifenglish{email:}{E-mail:}} & \href{mailto:\cvemail}{\cvemail} \\%
+        \textsc{\ifenglish{Website:}{URL:}} & \href{http://\cvwebsite}{\cvwebsite} \\%
+        \textsc{LinkedIn:} & \href{https://www.linkedin.com/in/jose-antunes-neto/}{\cvlinkedin}%
+    \end{tabular}%
+}
+
+\newcommand{\makebio}[0]{%
+    \section{\@cvsectionbio}%
+    \noindent%
+    \cvbio%
+}
+
+\newcommand{\makeeducation}[0]{%
+    \section{\@cvsectioneducation}%
+    \begin{tabular}{r|p{10.75cm}}%
+        \edudata%
+    \end{tabular}%
+}
+
+\newcommand{\makework}[0]{%
+    \section{\@cvsectionwork}%
+    \begin{tabular}{r|p{10.75cm}}%
+        \workdata%
+    \end{tabular}%
+}
+
+\newcommand{\makeresearch}[0]{%
+    \clearpage%
+    \begin{samepage}%
+        \section{\@cvsectionresearch}%
+        \subsection{\@cvsectionpublications}%
+        \publicationsdata%
+        \subsection{\@cvsectionworkingpapers}%
+        \workingpapersdata%
+        \subsection{\@cvsectionprojects}%
+        \projectsdata%
+    \end{samepage}%
+}
+
+\newcommand{\makeawards}[0]{%
+    \section{\@cvsectionawards}%
+    \begin{tabular}{r|p{10.5cm}}%
+        \awardsdata%
+    \end{tabular}%
+}
+
+\newcommand{\makelanguages}[0]{%
+    \section{\@cvsectionlanguages}%
+    \begin{tabular}{r|l}%
+        \languagesdata%
+    \end{tabular}%
+}
+
+\newcommand{\makeskills}[0]{%
+    \section{\@cvsectioncomputer}%
+    \begin{tabular}{r|l}%
+        \skillsdata%
+    \end{tabular}%
+}

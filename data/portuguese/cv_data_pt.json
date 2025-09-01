@@ -1,0 +1,141 @@
+{
+  "personal": {
+    "name": "Antunes Neto, José",
+    "birth": "Itabirito, Brasil | 3 de abril de 1996",
+    "address_us": "2211 Campus Drive, Office 4348. Evanston, IL. 60208",
+    "address_br": "Rua Belo Vale, 125, Matozinhos. Itabirito-MG, Brasil. 35452-068",
+    "phone_us": "+1 (773) 312-1395",
+    "phone_br": "+55 (31) 98930-1667",
+    "email": "jose.neto@kellogg.northwestern.edu",
+    "website": "joseparreiras.github.io",
+    "linkedin": "in/jose-antunes-neto"
+  },
+  "education": [
+    {
+      "start_period": "Ago 2020",
+      "end_period": "Dez 2025",
+      "end_note": "(Previsto)",
+      "degree": "Ph.D. em Finanças",
+      "institution": "Kellogg School of Management – Northwestern University",
+      "field": "Finanças (Econometria e Economia Quantitativa)",
+      "program": "Programa STEM",
+      "gpa": "3.52 de 4"
+    },
+    {
+      "start_period": "Jan 2018",
+      "end_period": "Mai 2020",
+      "degree": "Mestrado em Economia",
+      "institution": "Escola de Economia de São Paulo – FGV",
+      "field": "Economia",
+      "thesis": "Teste de Características Comuns de Longa Memória em Processos de Volatilidade",
+      "thesis_url": "http://hdl.handle.net/10438/29188",
+      "supervisor": "Prof. Marcelo Fernandes",
+      "gpa": "8.53 de 10"
+    },
+    {
+      "start_period": "Jan 2014",
+      "end_period": "Dez 2017",
+      "degree": "Bacharelado em Economia",
+      "institution": "IBMEC-MG, Belo Horizonte",
+      "field": "Economia",
+      "thesis": "Análise da Evolução da Dívida Europeia",
+      "advisor": "Prof. Arilton Teixeira",
+      "ranking": "Entre os 3 melhores alunos da turma",
+      "gpa": "90.60 de 100"
+    }
+  ],
+  "work_experience": [
+    {
+      "start_period": "Out 2024",
+      "end_period": "Mar 2025",
+      "position": "Consultor de Pesquisa",
+      "company": "Jubarte Capital",
+      "description": "Coleta de dados e construção de base própria de mercados futuros de renda fixa no Brasil, com dados da B3 e ANBIMA. Desenvolvimento de ativos sintéticos para apoio a projetos de pesquisa."
+    },
+    {
+      "start_period": "Ago 2021",
+      "end_period": "Jun 2026",
+      "position": "Pesquisador de Doutorado",
+      "company": "Kellogg School of Management",
+      "description": "Pesquisa independente nas áreas de precificação de ativos e econometria financeira."
+    },
+    {
+      "start_period": "Mar 2020",
+      "end_period": "Mar 2022",
+      "position": "Pesquisador",
+      "company": "COVID-19 Analytics",
+      "company_url": "https://covid19analytics.com.br/",
+      "description": "Coleta e análise de dados da pandemia no Brasil. Estimativa de modelos para projeção de casos e monitoramento do número de reprodução (R0)."
+    },
+    {
+      "start_period": "Jan 2020",
+      "end_period": "Jul 2020",
+      "position": "Assistente de Pesquisa",
+      "company": "B3 S.A.",
+      "description": "Assistente de pesquisa com os professores Marcelo Fernandes, Bruno Giovanetti e Fernando Chague (FGV/CEQEF). Análise do mercado acionário brasileiro, com foco no comportamento e modelagem da atuação de traders de alta frequência."
+    },
+    {
+      "start_period": "Out 2018",
+      "end_period": "Fev 2019",
+      "position": "Assistente de Pesquisa",
+      "company": "FEBRABAN",
+      "description": "Assistente de pesquisa do projeto \"Investigating the Dynamics of Lending and Money Market Interest Rates in Brazil: A closer look to disaggregated data\", com os professores Pedro Valls Pereira (FGV/CEQEF) e Emerson Marçal (FGV/CEMAP). Construção de base de dados, estimação de modelos e programação."
+    }
+  ],
+  "research": {
+    "publications": [
+      {
+        "title": "Testing for Long-Memory Common Features in Volatility Processes",
+        "coauthor": "com Marcelo Fernandes",
+        "venue": "FGV EESP – CME: Dissertações, Mestrado em Economia, 2020"
+      }
+    ],
+    "working_papers": [
+      {
+        "title": "The Impact of Information Shocks in the Dispersion of Betas",
+        "url": "https://joseparreiras.github.io/projects/news-and-betas"
+      },
+      {
+        "title": "Duration of Stock Market Crashes",
+        "url": "https://joseparreiras.github.io/projects/news-and-betas",
+        "coauthor": "com Ravi Jagannathan"
+      },
+      {
+        "title": "Volatility Timing with Option Based Measures",
+        "url": "https://joseparreiras.github.io/projects/news-and-betas"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "psytest",
+      "description": "Um módulo em python para a detecção de bollhas em séries de tempo financeiras.",
+      "version": "0.3.1",
+      "deployment_date": "Maio 2025",
+      "url": "https://joseparreiras.github.io/psytest"
+    }
+  ],
+  "scholarships": [
+    {
+      "start_period": "Jan 2018",
+      "end_period": "Fev 2018",
+      "name": "Bolsa de Pesquisa da EESP-FGV"
+    },
+    {
+      "start_period": "Mar 2018",
+      "end_period": "Mar 2020",
+      "name": "Bolsa de Pesquisa da CAPES"
+    }
+  ],
+  "languages": [
+    {"language": "Português", "level": "Nativo"},
+    {"language": "Inglês", "level": "Fluente"},
+    {"language": "Espanhol", "level": "Conhecimento intermediário"}
+  ],
+  "skills": [
+    {"level": "Avançado", "skills": "Python, R, SQL"},
+    {"level": "Intermediário", "skills": "LaTeX, Git, Web Scraping, Microsoft Office"},
+    {"level": "Básico", "skills": "Stata, Cloud Computing"}
+  ],
+  "bio": "Busco ativamente oportunidades em \\textit{asset management}, \\textit{research} e demais áreas do mercado financeiro, onde possa aplicar minha formação quantitativa e experiência em econometria financeira e modelagem preditiva. Sou doutorando em Finanças na Kellogg School of Management – Northwestern University e atuo no desenvolvimento de modelos para previsão e análise de séries temporais macroeconômicas e financeiras, utilizando técnicas de econometria e machine learning. Minha pesquisa e prática profissional estão voltadas para a otimização de estratégias de investimento e a gestão de risco em bancos, fundos e gestoras de recursos."
+}

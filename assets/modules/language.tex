@@ -1,0 +1,55 @@
+% Language options and definitions
+\newif\if@cvenglish
+\newif\if@cvportuguese
+
+% Default language
+\@cvenglishtrue
+\@cvportuguesefalse
+
+% Language options
+\DeclareOption{english}{\@cvenglishtrue\@cvportuguesefalse}
+\DeclareOption{portuguese}{\@cvportuguesetrue\@cvenglishfalse}
+\DeclareOption{pt}{\@cvportuguesetrue\@cvenglishfalse}
+\DeclareOption{en}{\@cvenglishtrue\@cvportuguesefalse}
+
+% Set language-specific files and data
+\if@cvportuguese
+    \newcommand{\@cvlang}{pt}
+    \newcommand{\@cvdatafile}{data/portuguese/cv_data_pt.json}
+\else
+    \newcommand{\@cvlang}{en}
+    \newcommand{\@cvdatafile}{data/english/cv_data_en.json}
+\fi
+
+% Section titles based on language
+\if@cvportuguese
+    \newcommand{\@cvsectionpersonal}{Dados Pessoais}
+    \newcommand{\@cvsectionbio}{Resumo Profissional}
+    \newcommand{\@cvsectioneducation}{Educação}
+    \newcommand{\@cvsectionwork}{Experiência Profissional}
+    \newcommand{\@cvsectionresearch}{Pesquisa}
+    \newcommand{\@cvsectionpublications}{Publicações}
+    \newcommand{\@cvsectionworkingpapers}{Trabalhos em Andamento}
+    \newcommand{\@cvsectionprojects}{Projetos}
+    \newcommand{\@cvsectionawards}{Bolsas e Premiações}
+    \newcommand{\@cvsectionlanguages}{Idiomas}
+    \newcommand{\@cvsectioncomputer}{Skills}
+    \newcommand{\@cvsectionteaching}{Experiência Docente}
+\else
+    \newcommand{\@cvsectionpersonal}{Personal Data}
+    \newcommand{\@cvsectionbio}{Bio}
+    \newcommand{\@cvsectioneducation}{Education}
+    \newcommand{\@cvsectionwork}{Work Experience}
+    \newcommand{\@cvsectionresearch}{Research}
+    \newcommand{\@cvsectionpublications}{Publications}
+    \newcommand{\@cvsectionworkingpapers}{Working Papers}
+    \newcommand{\@cvsectionprojects}{Projects}
+    \newcommand{\@cvsectionawards}{Scholarships and Awards}
+    \newcommand{\@cvsectionlanguages}{Languages}
+    \newcommand{\@cvsectioncomputer}{Computer Skills}
+    \newcommand{\@cvsectionteaching}{Teaching Experience}
+\fi
+
+% Helper commands for conditional text
+\newcommand{\ifenglish}[2]{\if@cvenglish#1\else#2\fi}
+\newcommand{\ifportuguese}[2]{\if@cvportuguese#1\else#2\fi}
